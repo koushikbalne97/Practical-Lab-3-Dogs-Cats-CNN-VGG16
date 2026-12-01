@@ -1,4 +1,4 @@
-# Practical Lab 3 ? Dogs and Cats Classification
+# Practical Lab 3 - Dogs and Cats Classification
 
 ## Objective
 
