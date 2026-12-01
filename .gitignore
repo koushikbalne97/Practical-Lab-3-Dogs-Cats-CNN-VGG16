@@ -1,0 +1,26 @@
+# Original flat 25,000-image source files; keep the prepared split folders.
+data/train/*.jpg
+
+# Local Keras cache and downloaded pretrained weights.
+.keras/
+
+# Python and notebook caches.
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Temporary and operating-system files.
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# This checkpoint is larger than GitHub's 100 MB per-file limit.
+models/best_vgg16.keras
+
+data/
